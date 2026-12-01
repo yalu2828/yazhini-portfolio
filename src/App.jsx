@@ -8,6 +8,7 @@ import Experience from "./components/Experience";
 import Certifications from "./components/Certifications";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Projects from "./components/Projects";
 
 function App() {
   return (
@@ -26,6 +27,8 @@ function App() {
       <Skills />
 
       <Experience />
+
+      <Projects/>
 
       <Certifications />
 
