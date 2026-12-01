@@ -1,12 +1,6 @@
 
 import { motion } from "framer-motion";
-import {
-  FaGithub,
-  FaExternalLinkAlt,
-  FaHospital,
-  FaFileAlt,
-  FaArrowUpRightFromSquare,
-} from "react-icons/fa";
+import { FaGithub, FaExternalLinkAlt, FaHospital, FaFileAlt } from "react-icons/fa";
 
 const projects = [
   {
